@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0048/t/v1/juan/0
+seq: 0
+front:
+  text: 灌頂經卷第十二
+  hash: sha256:f1cbbba47c6d29e3cbe2e96d939a9c3598e647cd721ee26e20335568275a3979
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 藥師琉璃光如來本願功德經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0450.xml
+    old_id: T14n0450
+hash: sha256:f9e6ec741c7de8072534e5f5bcebd4c267d3100cb22b4f8a9cc62f4cef2b7bb4
