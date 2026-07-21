@@ -19,10 +19,10 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6i0048_000-T.yaml, hash: 'sha256:f9e6ec741c7de8072534e5f5bcebd4c267d3100cb22b4f8a9cc62f4cef2b7bb4'}
+  - {seq: 0, filename: KR6i0048_000-T.yaml, hash: 'sha256:d8c03891b041c361f0f2eeba38a2abc21c59b01cc6b4a2be6ae9491207b59dc5'}
   - {seq: 1, filename: KR6i0048_001-T.yaml, hash: 'sha256:db1ebaa40dc77f1b8bf10dea4f69f44fa7d5af55000eea4a30d087df3c516542'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0048_000-T.markers.yaml, hash: 'sha256:904c38af45369b62efec44e835bde1656fa9139fa96e35247f7c88d997cdd0ea'}
+  - {seq: 0, role: markers, filename: assets/KR6i0048_000-T.markers.yaml, hash: 'sha256:8f332796abf536f8650dd04352887ac97420974f30c039fb024639dbff30a5db'}
   - {seq: 1, role: markers, filename: assets/KR6i0048_001-T.markers.yaml, hash: 'sha256:9638a8270c50304f5cf8ea7196620c73b87b359a3d4efe8a7f84f2bf49061202'}
 table_of_contents:
 - ref:
@@ -35,4 +35,4 @@ table_of_contents:
   label: 藥師琉璃光如來本願功德經
   type: juan
   level: 1
-hash: sha256:646ef3e3bab1bbcacbca60228f88ac442ced82d151331876df57dbe01f718357
+hash: sha256:be4f7f6b41a1dc825fb01226fa75711a3738f4980a440c775315cc1b339bda17

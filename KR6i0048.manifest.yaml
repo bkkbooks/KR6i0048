@@ -39,10 +39,10 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6i0048_000.yaml, hash: 'sha256:f9e6ec741c7de8072534e5f5bcebd4c267d3100cb22b4f8a9cc62f4cef2b7bb4'}
+  - {seq: 0, filename: KR6i0048_000.yaml, hash: 'sha256:d8c03891b041c361f0f2eeba38a2abc21c59b01cc6b4a2be6ae9491207b59dc5'}
   - {seq: 1, filename: KR6i0048_001.yaml, hash: 'sha256:803a87ac9b79fe1c2d805ea0de22911ac16dce89f31e1a6e8cb4193b960e2233'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0048_000.markers.yaml, hash: 'sha256:5130163a29b1eb1a21abed1f1d40a1cd9e71a84e243fdb4bbe9d97ed11c92fda'}
+  - {seq: 0, role: markers, filename: assets/KR6i0048_000.markers.yaml, hash: 'sha256:0485c361705ac0958274179916dececd6abf9b26957dde4fb2347a03d90c71c0'}
   - {seq: 1, role: markers, filename: assets/KR6i0048_001.markers.yaml, hash: 'sha256:83da1d18118dd0f208846e9887a7762fe182127b93b5b4c1678b5c08894c7fbb'}
 table_of_contents:
 - ref:
@@ -55,7 +55,7 @@ table_of_contents:
   label: 藥師琉璃光如來本願功德經
   type: juan
   level: 1
-hash: sha256:7198f7971112137b11435cc7a16ad7700412c3b379e47231abd14c8c53b61e14
+hash: sha256:5e9d208b6d55773021a21746879a77bc4bf513a8cb6d6f5416eedcc4abb95f3e
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
